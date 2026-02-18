@@ -1,0 +1,35 @@
+Python 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+== RESTART: C:/Users/v.nikhilesh/Favorites/Downloads/nikhilesh.pyhton project ==
+
+==============================
+INTERNSHIP APPLICATION SYSTEM
+==============================
+
+✅ Total Applications Received: 5
+
+❌ Incomplete Applications Found: 2
+ - ID 2 | Bala Murugan | bala@gmail.com
+ - ID 5 |  | ram@gmail.com
+
+⚠ Duplicate Applications Found: 1
+ - ID 4 | Arun Duplicate | arun@gmail.com
+
+📌 Applications Organized Role-wise:
+ - Data Analyst: 2 applications
+ - Web Developer: 2 applications
+ - ML Engineer: 1 applications
+
+📌 Applications Organized College-wise:
+ - ABC College: 3 applications
+ - XYZ College: 1 applications
+ - PQR College: 1 applications
+
+⭐ Shortlisted Candidates: 4
+ - Arun Kumar | Data Analyst | Score: 100.0%
+ - Bala Murugan | Web Developer | Score: 100.0%
+ - Kavi Priya | ML Engineer | Score: 100.0%
+ - Arun Duplicate | Data Analyst | Score: 66.66666666666666%
+
+📁 Shortlist saved successfully as: shortlisted_candidates.csv
